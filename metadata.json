@@ -1,0 +1,8 @@
+{
+  "name": "GeoCapture",
+  "description": "Mobile web app to capture photos with accurate GPS coordinates and upload them for YOLO detection.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
